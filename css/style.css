@@ -1,6 +1,9 @@
 body{
-    
     margin: 0;
+    background-color: #000000;
+    color:#9C9C9C;
+    margin: 0 auto;
+    max-width: 1200px;
 }
 *, *::after, *::before{
     box-sizing: border-box;
@@ -9,24 +12,67 @@ body{
     font-style: normal;
     font-size: 14px;
 }
+header{
+    position: sticky;
+    top:0;
+    z-index: 100;
+}
+.nav-container{
+    margin: 0 auto;
+    max-width: 1280px;
+    background-color: #1B1B1B;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 24px 95px;
+    margin-top: 24px;
+    margin-bottom: 24px;
+}
+.nav-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap:30px;
+}
+.nav-list a{
+    text-decoration: none;
+    color:#9C9C9C;
+}
+.nav-list a:hover{
+    text-decoration: underline;
+}
 h1{
      font-family: "Playfair Display", serif;
      font-weight: 600;
      font-size: 48px;
 }
-div{
-    padding: 50px 100px;
+.about{
+    display: flex;
+    gap: 180px;
+    justify-content: center;
+    margin: 80px 0;
 }
-.about, .additional_education, .skills, .hobbies{
-    background-color: cadetblue;
+.about p{
+    margin-top: 10px;
 }
-
-.experience, .education, .languages{
-background-color: beige;
+.about button{
+    background-color: #3F8E00;
+    border: 1px solid #62BA1B;
+    border-radius: 5px;
+    padding: 21px 64px;
+    color: #FFFFFF;
+    margin-top: 30px;
 }
-
+.icon::after{
+    content: '→';
+    margin-left: 10px;
+}
 img{
     width: 300px;
+    height: 300px;
+    object-fit:cover;
+    border-radius: 200px;
+
 }
 table{
     border-collapse: collapse;
